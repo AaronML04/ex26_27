@@ -29,7 +29,7 @@ class UserSeeder extends Seeder
         ]);
 
         // Des d'un arxiu JSON
-        $jsonData = file_get_contents(env('APP_TEMP'));
+        $jsonData = file_get_contents(env('APP_TEMP') . 'ex2627.json');
         $usuaris = json_decode($jsonData, true);
         try {
             foreach ($usuaris['usuaris']['usuari'] as $usuari) {

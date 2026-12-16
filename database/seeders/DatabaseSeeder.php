@@ -25,7 +25,9 @@ class DatabaseSeeder extends Seeder
         $this->command->info('Executant Seeders ...');
         $this->call([
             RoleSeeder::class,
-            UserSeeder::class
+            UserSeeder::class,
+            CategorySeeder::class,
+            IncidenciaSeeder::class,
         ]);
 
         $this->command->info('Executant Factories ...');
