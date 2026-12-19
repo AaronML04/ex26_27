@@ -13,12 +13,12 @@ class Incidencia extends Model
 
 
 
-    public function incidencia_users()
+    public function incidencia_users()  // CORRECCIO: le podrias llamar simplemente 'users'
     {
         return $this->hasMany(User::class);  // 1:N
     }
 
-    public function incidencia_categories()
+    public function incidencia_categories()  // CORRECCIO: le podrias llamar simplemente 'categories'
     {
         return $this->hasMany(Category::class);  // 1:N
     }

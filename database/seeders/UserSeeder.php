@@ -34,8 +34,8 @@ class UserSeeder extends Seeder
         try {
             foreach ($usuaris['usuaris']['usuari'] as $usuari) {
                 User::create([
-                    'first_name' => $usuari['nom'],
-                    'last_name'  => $usuari['llinatges'],
+                    'first_name' => $usuari['first_name'],  // CORRECCIO: canviat 'nom' per 'first_name'
+                    'last_name'  => $usuari['last_name'],  // CORRECCIO: canviat 'cognom' per 'last_name'
                     'dni'        => $usuari['dni'],
                     'email'      => $usuari['email'],
                     'password'   => Hash::make($usuari['password']),

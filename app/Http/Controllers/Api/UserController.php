@@ -26,7 +26,7 @@ class UserController extends Controller
      */
     public function show(User $user)
     {
-        $user->load('categories')->load('comments')->load('posts')->load('comments.images');
+        //$user->load('categories')->load('comments')->load('posts')->load('comments.images');
         return (new UserResource($user))->additional(['meta' => 'Usuari mostrat correctament']);
     }
 
