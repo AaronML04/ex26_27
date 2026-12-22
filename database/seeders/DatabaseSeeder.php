@@ -25,7 +25,7 @@ class DatabaseSeeder extends Seeder
         $this->command->info('Executant Seeders ...');
         $this->call([
             RoleSeeder::class,
-            UserSeeder::class,
+            UserSeeder::class,  // CORRECCIO: lees 3 veces el JSON, fijate en la solucion
             // CategorySeeder::class,
             // IncidenciaSeeder::class,
         ]);

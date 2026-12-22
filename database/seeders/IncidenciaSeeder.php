@@ -18,8 +18,7 @@ class IncidenciaSeeder extends Seeder
             foreach (['pivot'] as $incidencia) {
                 $jsonData = file_get_contents(env('APP_TEMP') . $incidencia . '.json');
                 $incidencias = json_decode($jsonData, true);
-                foreach ($incidencias as $incidencia) {
-
+                foreach ($incidencias as $incidencia) {  // CORRECCIO: no escoges bien el nombre de la etiqueta del JSON
                     Incidencia::create([
                         'description' => $incidencia['name'],
                         'status' => $incidencia['status'],

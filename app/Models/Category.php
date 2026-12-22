@@ -13,6 +13,6 @@ class Category extends Model
 
     public function users()
     {
-        return $this->hasMany(User::class);  // 1:N
+        return $this->hasMany(User::class);  // 1:N  CORRECCIO: M:N belongsToMany
     }
 }

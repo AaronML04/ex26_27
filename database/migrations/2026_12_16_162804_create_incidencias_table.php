@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('incidencias', function (Blueprint $table) {
+        Schema::create('incidencias', function (Blueprint $table) {  // CORRECCIÓ: mejor en ingles
             $table->id();
             $table->text('description')->nullable();
             $table->string('status')->default('pending');

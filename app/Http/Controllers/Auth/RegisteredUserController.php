@@ -18,8 +18,8 @@ class RegisteredUserController extends Controller
         try {
             // Creació de l'usuari
             $user = User::create([
-                'first_name'         => $request['first_name'],  // CORRECCIÓ: canviat 'name' per 'first_name'
-                'last_name'          => $request['last_name'],  // CORRECCIÓ: canviat 'lastname' per 'last_name'
+                'first_name'         => $request['first_name'],  // CORRECCIO: canviat 'name' per 'first_name'
+                'last_name'          => $request['last_name'],  // CORRECCIO: canviat 'lastname' per 'last_name'
                 'email'              => $request['email'],
                 'dni'                => $request['dni'],
                 'phone'              => $request['phone'],

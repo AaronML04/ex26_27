@@ -16,7 +16,7 @@ class UserResource extends JsonResource
     {
         return [
             'identificador' => $this->id,
-            'nom' => $this->name,
+            'nom' => $this->first_name . ' ' . $this->last_name,  // CORRECCIÓ: canviat 'first_name' i 'last_name' per 'name'
             'email' => $this->email,
             'role' => $this->role->name,
             'creacio' => Carbon::parse($this->created_at)->format("d-m-Y h:m:s"),

@@ -16,7 +16,7 @@ class CategorySeeder extends Seeder
         $jsonData = file_get_contents(env('APP_TEMP') . 'ex2627.json');
         $c = json_decode($jsonData, true);
         try {
-            foreach ($c['categories'] as $category) {
+            foreach ($c['categories'] as $category) {  // CORRECCIO: no te funciona xq no existe esta etiqueta en el JSON
                 Category::create([
                     'name' => $category['name']
                 ]);
